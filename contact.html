@@ -1,0 +1,73 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact Us | CodeCraft</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <nav class="navbar">
+    <a href="index.html" class="logo">Code<span>Craft.</span></a>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="services.html">Services</a></li>
+      <li><a href="contact.html" class="active">Contact</a></li>
+      <li><a href="faq.html">FAQ</a></li>
+    </ul>
+    <button class="menu-toggle" id="menuToggle">☰</button>
+  </nav>
+</header>
+
+<main>
+  <section class="hero" style="justify-content:center; text-align:center; min-height:300px;">
+    <div class="hero-content">
+      <p class="tagline">GET IN TOUCH</p>
+      <h1>Let's <span>Talk.</span></h1>
+      <p class="hero-text" style="margin:0 auto;">
+        Have a project in mind? We'd love to hear from you.
+      </p>
+    </div>
+  </section>
+
+  <section class="contact-section section">
+    <div class="contact-info">
+      <h2>Contact Information</h2>
+      <p>Let's discuss how we can help your business grow.</p>
+      <p>📧 Email: hello@codecraft.example</p>
+      <p>📍 Location: Tamil Nadu, India</p>
+      <p>💬 Response: Within 1–2 business days</p>
+    </div>
+
+    <form class="contact-form" id="contactForm">
+      <h2>Send Us a Message</h2>
+
+      <label for="name">Your Name</label>
+      <input type="text" id="name" placeholder="Enter your name" required>
+
+      <label for="email">Email Address</label>
+      <input type="email" id="email" placeholder="Enter your email" required>
+
+      <label for="subject">Subject</label>
+      <input type="text" id="subject" placeholder="Enter subject" required>
+
+      <label for="message">Your Message</label>
+      <textarea id="message" rows="5" placeholder="Write your message..." required></textarea>
+
+      <button type="submit" class="btn primary-btn">Send Message</button>
+      <p id="formMessage" aria-live="polite"></p>
+    </form>
+  </section>
+</main>
+
+<footer>
+  <p>© 2026 CodeCraft. All Rights Reserved.</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
